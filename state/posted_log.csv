@@ -90,3 +90,5 @@ date,padyam,platform,status,detail,logged_at_utc
 2026-12-03,47,youtube,error,"('invalid_client: The provided client secret is invalid.', {'error': 'invalid_client', 'error_description': 'The provided client secret is invalid.'})",2026-12-02T22:22:28+00:00
 2026-12-04,48,instagram,ok,media 18124348253068623,2026-12-04T01:42:43+00:00
 2026-12-04,48,youtube,error,"('invalid_client: The provided client secret is invalid.', {'error': 'invalid_client', 'error_description': 'The provided client secret is invalid.'})",2026-12-04T01:42:43+00:00
+2026-12-05,49,instagram,ok,media 18070385882535733,2026-12-05T08:46:28+00:00
+2026-12-05,49,youtube,error,"('invalid_client: The provided client secret is invalid.', {'error': 'invalid_client', 'error_description': 'The provided client secret is invalid.'})",2026-12-05T08:46:28+00:00
