@@ -2,7 +2,7 @@ name: Daily padyam
 
 on:
   schedule:
-    - cron: "0 1 * * *"        # 01:00 UTC = 06:30 IST (GitHub may start it up to ~30 min late)
+ # - cron: "0 1 * * *"        # 01:00 UTC = 06:30 IST (GitHub may start it up to ~30 min late)
   workflow_dispatch:
     inputs:
       verse:
